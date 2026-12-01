@@ -7,7 +7,7 @@
 
 * { box-sizing: border-box; }
 
-html { font-size: 17px; }
+html { font-size: 15px; }
 
 body {
   margin: 0;
@@ -49,9 +49,9 @@ a:hover, a:focus { text-decoration: underline; }
 .papers .title { display: block; font-weight: 600; }
 .papers .meta { display: block; color: var(--muted); }
 .papers p { margin: 0.3rem 0 0; }
+.note { color: var(--muted); }
 
 @media (max-width: 480px) {
-  html { font-size: 16px; }
   main { padding-top: 2rem; }
   h1 { font-size: 1.8rem; }
 }
